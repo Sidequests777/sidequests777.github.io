@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bill Split</title>
+  <meta name="description" content="Split a bill and the tip between friends, in seconds.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1 data-t="title">Bill Split</h1>
+    <label><span data-t="bill">Bill amount</span>
+      <input id="bill" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0.00"></label>
+    <label><span data-t="tip">Tip</span> <output id="tipOut">10%</output>
+      <input id="tip" type="range" min="0" max="25" step="1" value="10"></label>
+    <label><span data-t="people">People</span>
+      <span class="stepper">
+        <button type="button" id="less" aria-label="One person less">−</button>
+        <output id="people">2</output>
+        <button type="button" id="more" aria-label="One person more">+</button>
+      </span></label>
+    <label class="check"><input id="round" type="checkbox"> <span data-t="round">Round each share up</span></label>
+    <section class="result" aria-live="polite">
+      <div><span data-t="each">Each pays</span><strong id="each">0.00</strong></div>
+      <div><span data-t="tipTotal">Tip</span><span id="tipTotal">0.00</span></div>
+      <div><span data-t="total">Total</span><span id="total">0.00</span></div>
+    </section>
+  </main>
+  <footer><a href="privacy.html" data-t="privacy">Privacy</a> · Mindelabs</footer>
+  <script src="app.js"></script>
+</body>
+</html>
