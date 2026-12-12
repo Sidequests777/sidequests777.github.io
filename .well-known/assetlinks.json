@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mindelabs.billsplit",
+      "sha256_cert_fingerprints": [
+        "E7:C8:D3:DE:E6:67:FE:0B:83:E1:AA:EC:D2:87:E5:49:F4:9C:AE:87:92:44:10:9A:E2:2E:42:4B:DE:93:18:77"
+      ]
+    }
+  }
+]
