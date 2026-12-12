@@ -7,7 +7,10 @@
       "namespace": "android_app",
       "package_name": "com.mindelabs.billsplit",
       "sha256_cert_fingerprints": [
-        "E7:C8:D3:DE:E6:67:FE:0B:83:E1:AA:EC:D2:87:E5:49:F4:9C:AE:87:92:44:10:9A:E2:2E:42:4B:DE:93:18:77"
+        "E7:C8:D3:DE:E6:67:FE:0B:83:E1:AA:EC:D2:87:E5:49:F4:9C:AE:87:92:44:10:9A:E2:2E:42:4B:DE:93:18:77",
+        "03:74:FE:EE:F4:86:DA:C4:9D:09:56:88:0F:FB:A2:43:15:C0:93:C8:5C:DF:F0:3F:5E:2A:17:8C:E1:EA:B2:8F",
+        "F5:99:4D:41:A1:F3:FD:E6:40:87:D1:EF:60:3C:47:53:EF:86:3D:45:35:FD:50:44:35:19:4D:5F:1A:79:0F:6F",
+        "CB:BF:6D:24:E9:03:4A:5D:88:A5:73:DA:2F:6E:13:C9:53:9B:7C:85:BD:4E:F2:41:21:A3:38:B8:B9:B6:9F:7E"
       ]
     }
   }
