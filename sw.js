@@ -1,5 +1,5 @@
 // Offline: serve the app's own files from the cache, fetch the rest. Bump the name when a file changes.
-const CACHE = 'billsplit-1';
+const CACHE = 'billsplit-2';
 const FILES = ['./', 'index.html', 'app.js', 'style.css', 'privacy.html', 'manifest.webmanifest', 'icon-192.png'];
 
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))));
