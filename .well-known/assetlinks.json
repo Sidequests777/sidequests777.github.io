@@ -13,5 +13,17 @@
         "CB:BF:6D:24:E9:03:4A:5D:88:A5:73:DA:2F:6E:13:C9:53:9B:7C:85:BD:4E:F2:41:21:A3:38:B8:B9:B6:9F:7E"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mindelabs.cleardeal",
+      "sha256_cert_fingerprints": [
+        "F3:76:6C:FE:35:89:68:A3:30:B1:B5:E9:FB:53:73:A7:8F:9A:E3:09:BC:FD:60:1F:3C:94:BA:67:BA:BC:FB:26"
+      ]
+    }
   }
 ]
